@@ -208,6 +208,6 @@ This dashboard can help bakery management:
 - Add AI-based production recommendations.
 ---
 
-## ⭐ Project
+## ⭐ Project link - https://app.powerbi.com/links/JxjRfEByKO?ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f&pbi_source=linkShare&bookmarkGuid=75de0680-d3c5-4401-a452-64d266420ab4
 
 If you find this project useful, consider giving the repository a ⭐ on GitHub.
